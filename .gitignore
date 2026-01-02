@@ -1,0 +1,21 @@
+# Binaries
+bookscribe
+bookscribe-*
+*.exe
+
+# Images and outputs
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pdf
+*.md
+!README.md
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
